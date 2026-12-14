@@ -1,0 +1,25 @@
+[project]
+name = "noman-limo-captions"
+version = "1.0.0"
+description = "Noman Limo Service - Caption Maker"
+requires-python = ">=3.10"
+dependencies = [
+    "flet>=1.0.0",
+    "certifi",
+]
+
+[tool.flet]
+org = "com.nomanlimo"
+product = "Noman Limo Captions"
+company = "Noman Limo Service"
+copyright = "Copyright (C) 2026 Noman Limo Service"
+
+[tool.flet.app]
+path = "src"
+
+[tool.flet.splash]
+color = "#141c2f"
+dark_color = "#141c2f"
+
+[tool.flet.android.permission]
+"android.permission.INTERNET" = true
